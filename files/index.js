@@ -5,10 +5,10 @@ const port = process.env.SERVER_PORT || process.env.PORT || 3000;
 const UUID = process.env.UUID || 'c2a354e0-2549-4700-b092-604e61299cbd'; //若需要改UUID，需要在config.json里改为一致
 const NEZHA_SERVER = process.env.NEZHA_SERVER || 'nezha.97553557.cf';     
 const NEZHA_PORT = process.env.NEZHA_PORT || '443';                     // 哪吒端口为{443,8443,2096,2087,2083,2053}其中之一开启tls
-const NEZHA_KEY = process.env.NEZHA_KEY || 'npmWfmCVF8A52Nm0mj';
-const ARGO_DOMAIN = process.env.ARGO_DOMAIN || 'cho0701.fly01--abcde.cf';     // 建议使用token，argo端口8080，cf后台设置需对应,使用json需上传json和yml文件至files目录
-const ARGO_AUTH = process.env.ARGO_AUTH || 'eyJhIjoiOTZhNjk3YmU2ZTgyM2I2ZDlhNmIyNTdiMGFiOGU0NjUiLCJ0IjoiMDAyYjUzOWYtZDYxZS00MTFkLTliZTMtMGE5YWFlZWQzMjA2IiwicyI6Ik5UVXpPREZsTm1JdE5USTFaQzAwTkRBekxXRXdNVEV0T0Rjd1lURmlOMlV5Wm1KaiJ9';
-const CFIP = process.env.CFIP || 'na.ma';
+const NEZHA_KEY = process.env.NEZHA_KEY || 'A37lUoigEy6BoQRy8S';
+const ARGO_DOMAIN = process.env.ARGO_DOMAIN || 'choreo0315.oo00oo.pp.ua';     // 建议使用token，argo端口8080，cf后台设置需对应,使用json需上传json和yml文件至files目录
+const ARGO_AUTH = process.env.ARGO_AUTH || 'eyJhIjoiY2IwYTU5NWMwN2Q0NTcxZmMyN2NkMDA4OTZiYzgzMmUiLCJ0IjoiYjA0Y2YxYTgtNGZjMS00ZTUwLWIxODctMTgyNjg3ZGEwOTViIiwicyI6IlpHWXhNVGRoWTJFdE1HVmlNeTAwTldJMUxXRmtabVV0TXpBM01HRTBORGxoTkRNMiJ9';
+const CFIP = process.env.CFIP || 'skk.moe';
 const NAME = process.env.NAME || 'Choreo';
 
 // root route
